@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hot Topics Trending"
+  short_description: "Find and explain credible current trends"
+  default_prompt: "Use $hot-topics-trending to extract key topics from my input and explain the most important current trends with sources."
